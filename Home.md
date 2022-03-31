@@ -9,3 +9,9 @@
 ## Разные ссылочки
 
 ### [Макет в Figma](https://www.figma.com/file/4Zn00fNPzeGb8DGeaQm0aT/TrackTor?node-id=0%3A1)
+
+### React-native
+
+#### [Компонент карты](https://github.com/react-native-maps/react-native-maps)
+
+#### [Компонент up-down слайдера](https://github.com/Abhijeet-Ashapure/react-native-sliding-up-down-panel)
