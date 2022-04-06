@@ -6,9 +6,13 @@
 
 ### [Участники](https://github.com/shlyapos/TrackTor/wiki/%D0%A3%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%B8)
 
+### [API Model](https://github.com/shlyapos/TrackTor/wiki/API---Model)
+
 ## Разные ссылочки
 
 ### [Макет в Figma](https://www.figma.com/file/4Zn00fNPzeGb8DGeaQm0aT/TrackTor?node-id=0%3A1)
+
+### [Фреймворк для работы с картами Leaflet](https://github.com/Leaflet/Leaflet)
 
 ### React-native
 
