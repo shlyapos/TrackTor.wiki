@@ -18,4 +18,4 @@
 
 #### [Компонент карты](https://github.com/react-native-maps/react-native-maps)
 
-#### [Компонент up-down слайдера](https://github.com/Abhijeet-Ashapure/react-native-sliding-up-down-panel)
+#### [Компонент up-down слайдера](https://github.com/octopitus/rn-sliding-up-panel)
