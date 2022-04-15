@@ -19,3 +19,5 @@
 #### [Компонент карты](https://github.com/react-native-maps/react-native-maps)
 
 #### [Компонент up-down слайдера](https://github.com/octopitus/rn-sliding-up-panel)
+
+#### [Крутой material bottom navigator](https://reactnavigation.org/docs/material-bottom-tab-navigator/)
