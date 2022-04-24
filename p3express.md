@@ -1,6 +1,8 @@
 # Шаги p3express
 
-[p3express подробнее](https://p3express.ru/guide)
+[p3express подробнее](https://p3express.ru/guide) 
+
+![](https://static.tildacdn.com/tild3635-3661-4637-b935-393739373231/C_p3express_20___-02.png)
 
 ## Запуск проекта
 - A01. Назначить спонсора (для учебного проекта не нужно)
