@@ -34,11 +34,12 @@ export interface Track {
 }
 
 export interface CreateTrack {
-  id: string;
+  userId: string;
   name: string;
   transport: Transport;
   coords: [];
   distance: number;
   region: string;
+  time: string;
 }
 ```
