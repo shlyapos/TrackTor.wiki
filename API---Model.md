@@ -37,6 +37,7 @@ export interface CreateTrack {
   id: string;
   name: string;
   transport: Transport;
-  coords: []
+  coords: [];
+  distance: number;
 }
 ```
