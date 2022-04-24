@@ -10,6 +10,8 @@
 
 ### [p3express](https://github.com/shlyapos/TrackTor/wiki/P3express/)
 
+### [Анализ рисков](/shlyapos/TrackTor/wiki/Анализ-рисков)
+
 ## Разные ссылочки
 
 ### [Макет в Figma](https://www.figma.com/file/4Zn00fNPzeGb8DGeaQm0aT/TrackTor?node-id=0%3A1)
